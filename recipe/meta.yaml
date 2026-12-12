@@ -3,7 +3,7 @@
 
 package:
   name: r-adehabitatma
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: abca2d0b93e6851b56c660f28a2390dc4010d08d91a51107185101c009cfd683
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
